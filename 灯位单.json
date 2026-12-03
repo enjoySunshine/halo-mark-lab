@@ -1,0 +1,198 @@
+{
+  "title": "灯位单",
+  "lamp": {
+    "longitude": 3.2,
+    "latitude": 50.6,
+    "lonText": "3.2",
+    "latText": "50.6",
+    "note": "灯位留在圈心，不参与任何取整"
+  },
+  "source": {
+    "generator": "lamp-sheet.js",
+    "bufferModule": "index.js",
+    "engine": "jsts GeoJSON buffer (quadrantSegments=8)",
+    "ringCoordinateCount": 33,
+    "closingPointEqualsFirst": true,
+    "pickedPointNumbers": [
+      1,
+      9,
+      17,
+      25
+    ],
+    "precisionPolicy": "原样记录 Node 浮点字符串，不四舍五入、不修成 3.4 / 3.2 / 50.8"
+  },
+  "rings": [
+    {
+      "id": "degrees-0.2",
+      "title": "0.2 度圈",
+      "radius": 0.2,
+      "units": "degrees",
+      "label": "0.2 度",
+      "sameAs": null,
+      "pointCount": 33,
+      "points": [
+        {
+          "no": 1,
+          "direction": "正东",
+          "coordinates": [
+            3.4000000000000004,
+            50.6
+          ]
+        },
+        {
+          "no": 9,
+          "direction": "正南",
+          "coordinates": [
+            3.2,
+            50.4
+          ]
+        },
+        {
+          "no": 17,
+          "direction": "正西",
+          "coordinates": [
+            3,
+            50.6
+          ]
+        },
+        {
+          "no": 25,
+          "direction": "正北",
+          "coordinates": [
+            3.2000000000000006,
+            50.800000000000004
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kilometers-10",
+      "title": "10 公里圈",
+      "radius": 10,
+      "units": "kilometers",
+      "label": "10 公里",
+      "sameAs": null,
+      "pointCount": 33,
+      "points": [
+        {
+          "no": 1,
+          "direction": "正东",
+          "coordinates": [
+            3.2899928005759542,
+            50.6
+          ]
+        },
+        {
+          "no": 9,
+          "direction": "正南",
+          "coordinates": [
+            3.2,
+            50.510007199424045
+          ]
+        },
+        {
+          "no": 17,
+          "direction": "正西",
+          "coordinates": [
+            3.110007199424046,
+            50.6
+          ]
+        },
+        {
+          "no": 25,
+          "direction": "正北",
+          "coordinates": [
+            3.2000000000000006,
+            50.68999280057596
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meters-10000",
+      "title": "10000 米圈",
+      "radius": 10000,
+      "units": "meters",
+      "label": "10000 米",
+      "sameAs": "kilometers-10",
+      "pointCount": 33,
+      "points": [
+        {
+          "no": 1,
+          "direction": "正东",
+          "coordinates": [
+            3.2899928005759542,
+            50.6
+          ]
+        },
+        {
+          "no": 9,
+          "direction": "正南",
+          "coordinates": [
+            3.2,
+            50.510007199424045
+          ]
+        },
+        {
+          "no": 17,
+          "direction": "正西",
+          "coordinates": [
+            3.110007199424046,
+            50.6
+          ]
+        },
+        {
+          "no": 25,
+          "direction": "正北",
+          "coordinates": [
+            3.2000000000000006,
+            50.68999280057596
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miles-10",
+      "title": "10 英里圈",
+      "radius": 10,
+      "units": "miles",
+      "label": "10 英里",
+      "sameAs": null,
+      "pointCount": 33,
+      "points": [
+        {
+          "no": 1,
+          "direction": "正东",
+          "coordinates": [
+            3.344828884672759,
+            50.6
+          ]
+        },
+        {
+          "no": 9,
+          "direction": "正南",
+          "coordinates": [
+            3.2,
+            50.45517111532724
+          ]
+        },
+        {
+          "no": 17,
+          "direction": "正西",
+          "coordinates": [
+            3.055171115327241,
+            50.6
+          ]
+        },
+        {
+          "no": 25,
+          "direction": "正北",
+          "coordinates": [
+            3.2000000000000006,
+            50.74482888467276
+          ]
+        }
+      ]
+    }
+  ]
+}
